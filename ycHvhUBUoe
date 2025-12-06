@@ -1,0 +1,12 @@
+import random
+
+options = ["A", "B", "C", "D", "E"]
+question = "What is the capital of France?"
+answer = "A"
+
+print(question)
+for i in range(4):
+    random_answer = random.choice(options)
+    print(f"{options[i]}. {random_answer}")
+
+print("The correct answer is: " + answer)
